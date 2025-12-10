@@ -1,0 +1,63 @@
+# 【YOLO 学习】
+YOLO 约等于 ultralytics
+
+## 安装 YOLO
+	下载 ultralytics 源码
+		https://github.com/ultralytics/ultralytics/tree/v8.3.163
+		D:\TOOL\ultralytics-8.3.163
+	下载需要的训练模型
+		https://github.com/ultralytics/assets/releases  下载【yolo11n】开头的六个文件
+		放在【ultralytics】源码路径【D:\TOOL\ultralytics-8.3.163】中
+## 安装 Anaconda
+	下载安装【anaconda】
+		搜索 “tuan anaconda” 或 https://mirrors4.tuna.tsinghua.edu.cn/help/anaconda/
+	熟悉【anaconda prompt】
+	设置【conda】和【pip】镜像（可选）
+			打开【anaconda prompt】输入“notepad .condarc”打开或创建文件
+			内容改为“https://mirrors4.tuna.tsinghua.edu.cn/help/anaconda/”网址中配置
+			输入“type .condarc”校验
+		【pip】
+			搜索 “tuan pip” 或 https://mirrors.tuna.tsinghua.edu.cn/help/pypi/  在页面查找相关配置
+			打开【anaconda prompt】输入 pip config set global.index-url https://mirrors.tuna.tsinghua.edu.cn/pypi/web/simple
+## 安装 YOLO 环境
+	创建 YOLO 环境
+		打开【anaconda prompt】
+		查看当前环境【conda env list】
+		创建环境【conda create -n yolo python=3.11】
+		切换环境【conda activate yolo】
+	安装pyTorch
+		重要：选择版本与显卡型号相关。我的显卡是3060，选择2.5.0+CUDA11.8
+		检查显卡型号【anaconda prompt】输入【nvidia-smi】
+		下载 【pyTorch】
+			打开“https://pytorch.org/get-started/previous-versions/” 
+			执行 官方：pip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://download.pytorch.org/whl/cu118
+			阿里镜像：pip install torch==2.5.0 torchvision==0.20.0 torchaudio==2.5.0 --index-url https://mirrors.aliyun.com/pytorch-wheels/cu118
+		验证：pip show torch
+			依次输入：python
+			import torchvision
+			import torch
+			torch.cuda.is_available()
+			torch.randn(1).cuda()
+	安装其他包
+		执行命令进入【ultralytics】安装路径。【pushd D:\TOOL\ultralytics-8.3.163】
+		安装其他包【pip install -e .】
+
+	
+	
+	
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
